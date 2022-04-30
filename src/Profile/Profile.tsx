@@ -604,7 +604,7 @@ const MainPanel = (props: any) => {
         )
     } else{
         return (
-            <Grid item xs={12} sm={7} md={9} lg={9} xl={9}>
+            <Grid item xs={12} sm={7} md={9} lg={9} xl={10}>
                 <Container
                     sx={{
                         minHeight: '225px',
@@ -1063,7 +1063,7 @@ const IdentityView = (props: any) => {
                                     spacing={2}
                                     rowSpacing={3}
                                     >    
-                                    <Grid item xs={12} sm={5} md={3} lg={3} xl={3}
+                                    <Grid item xs={12} sm={5} md={3} lg={3} xl={2}
                                     sx={{
                                     }}
                                     >
@@ -1551,6 +1551,7 @@ export function ProfileView(this: any, props: any) {
                 <Box
                     sx={{ 
                         p: 1, 
+                        mt: 12, 
                         mb: 3, 
                         width: '100%',
                         background: '#13151C',
@@ -1586,7 +1587,7 @@ export function ProfileView(this: any, props: any) {
         <React.Fragment>
             <Box
                 sx={{
-                    mt: 2,
+                    mt: 12,
                     
                 }}
             >
