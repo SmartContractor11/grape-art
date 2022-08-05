@@ -165,8 +165,7 @@ export default function TransferDomain(props: any) {
                 }catch(err:any){console.log("ERR: "+err)}
             }catch(e:any){
                 enqueueSnackbar(e.message ? `${e.name}: ${e.message}` : e.name, { variant: 'error' });
-            } 
-        
+            }   
     }
     
     function HandleSendSubmit(event: any) {
@@ -200,7 +199,7 @@ export default function TransferDomain(props: any) {
             //onClick={isConnected ? handleProfileMenuOpen : handleOpen}
             sx={{borderRadius:'17px'}}
             >
-            Transfer Domain
+            Transfer
         </Button>
         <BootstrapDialog
             onClose={handleClose}
