@@ -31,7 +31,7 @@ import { formatAmount, getFormattedNumberToLocale } from '../utils/grapeTools/he
 
 import ExplorerView from '../utils/grapeTools/Explorer';
 
-import { GRAPE_RPC_ENDPOINT, THEINDEX_RPC_ENDPOINT } from '../utils/grapeTools/constants';
+import { GRAPE_RPC_ENDPOINT } from '../utils/grapeTools/constants';
 import { MakeLinkableAddress, ValidateAddress, ValidateCurve, trimAddress, timeAgo } from '../utils/grapeTools/WalletAddress'; // global key handling
 //import { RevokeCollectionAuthority } from '@metaplex-foundation/mpl-token-metadata';
 
@@ -87,13 +87,13 @@ export function TokenView(props: any) {
         const pp = new Array;
         
         if (json?.result?.value){
-            for (var item of json.result?.value){
+            for (let item of json.result?.value){
                 pp.push(item);
             }
 
             setPortfolioPositions(pp);
 
-            for (var token of json.result?.value){
+            for (let token of json.result?.value){
                 if (token.account.data.parsed.info.mint === collectionAuthority.address){
                     setMyToken(token);
                 }
